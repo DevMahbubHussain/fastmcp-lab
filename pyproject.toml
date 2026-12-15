@@ -1,0 +1,19 @@
+[project]
+name = "fastmcp-lab"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "DevMahbubHussain", email = "devmahbubmamun@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastmcp[apps]>=4.2.9",
+]
+
+[project.scripts]
+fastmcp-lab = "fastmcp_lab:main"
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"
